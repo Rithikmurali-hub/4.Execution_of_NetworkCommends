@@ -27,6 +27,18 @@ This commands includes
 <BR>
 
 ## Output
+netstat:
+
+<img width="1302" height="695" alt="Screenshot 2026-11-27 084329" src="https://github.com/user-attachments/assets/66c1b8c7-faca-4987-9261-6cb007ed0068" />
+nslookup:
+
+<img width="1307" height="687" alt="Screenshot 2026-11-27 084512" src="https://github.com/user-attachments/assets/38f9df82-301b-4b33-a9f7-0be76995f9d4" />
+tracert:
+
+<img width="1307" height="422" alt="Screenshot 2026-11-27 084602" src="https://github.com/user-attachments/assets/637e2118-e4ed-4698-9795-98cfe71b82ac" />
+
+
+
 
 ## Result
 Thus Execution of Network commands Performed 
